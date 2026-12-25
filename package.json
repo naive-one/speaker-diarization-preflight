@@ -1,0 +1,29 @@
+{
+  "name": "speaker-diarization-preflight",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & stdio MCP server for NIST RTTM speaker overlap detection, complementary Hann overlap-add chunk planning, and multi-speaker audio stem export estimation.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://talksplit.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naive-one/speaker-diarization-preflight.git"
+  },
+  "bin": {
+    "speaker-preflight": "./bin/cli.mjs",
+    "speaker-preflight-mcp": "./bin/mcp-server.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "speaker-diarization",
+    "rttm",
+    "audio-separation",
+    "overlap-detection",
+    "hann-window",
+    "mcp-server",
+    "podcast-editing",
+    "talksplit"
+  ]
+}

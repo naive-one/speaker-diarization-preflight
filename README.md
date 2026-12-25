@@ -1,0 +1,47 @@
+# speaker-diarization-preflight
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Zero-dependency Node.js CLI & **stdio MCP Server** for preflighting multi-speaker audio separation pipelines:
+
+- **NIST RTTM Overlap Auditor** (): Parses diarization timelines, totals talk time per speaker, detects padded cross-talk overlap spans, and calculates cross-talk ratios.
+- **Complementary Hann Chunk Planner** (): Computes exact 5-minute + 4-second overlap-add boundaries and sample offsets to eliminate drift in hour-long recordings.
+- **48 kHz Multi-Stem Size Estimator** (): Predicts WAV 48 kHz, MP3 320 kbps, and 96 kbps preview transfer sizes.
+
+Built as an open-source companion to [**TalkSplit**](https://talksplit.com/) — browser-based multi-speaker audio separation with 45-second local waveform preview and 48 kHz WAV/MP3/TXT/SRT/RTTM exports.
+
+## Quick Start
+
+```bash
+# Run built-in test suite (Node 20+, zero npm dependencies)
+npm test
+
+# Audit a NIST RTTM file
+node bin/cli.mjs analyze-rttm sample.rttm
+
+# Plan 5-minute Hann chunks for a 60-minute podcast
+node bin/cli.mjs plan-chunks 3600 48000
+```
+
+## MCP Server (JSON-RPC 2.0 over stdio)
+
+```bash
+node bin/mcp-server.mjs
+```
+
+Includes `glama.json` metadata and three tools: `analyze_rttm_overlaps`, `plan_hann_chunks`, and `estimate_stem_export_sizes`.
+
+## Supported Separation Workflows
+
+- [Split Audio by Speaker Online (TalkSplit)](https://talksplit.com/)
+- [Separate Two Voices from One Recording](https://talksplit.com/separate-two-voices)
+- [Podcast Speaker Splitter](https://talksplit.com/podcast-speaker-splitter)
+- [Interview Audio Splitter](https://talksplit.com/interview-audio-splitter)
+- [Online Speaker Diarization & RTTM Export](https://talksplit.com/speaker-diarization-online)
+- [Separate Dialogue from Background Music](https://talksplit.com/separate-dialogue-from-music)
+
+## Documentation & Mirrors
+
+- **GitHub Pages**: https://naive-one.github.io/speaker-diarization-preflight/
+- **Read the Docs**: https://speaker-diarization-preflight.readthedocs.io/en/latest/
+- **Telegraph Engineering Reference**: https://telegra.ph/Multi-Speaker-Audio-Separation-Preflight-Guide-RTTM-Overlaps-Hann-Overlap-Add--48-kHz-Stems-12-25

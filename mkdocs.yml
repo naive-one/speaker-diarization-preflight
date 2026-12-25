@@ -1,0 +1,9 @@
+site_name: Speaker Diarization Preflight
+site_description: NIST RTTM cross-talk overlap auditor, complementary Hann chunk planner, and 48 kHz multi-speaker audio separation reference.
+site_url: https://speaker-diarization-preflight.readthedocs.io/
+repo_url: https://github.com/naive-one/speaker-diarization-preflight
+nav:
+  - Overview: index.md
+  - Overlap Detection & RTTM: rttm-overlaps.md
+  - Hann Chunking & Stem Math: hann-chunking.md
+  - MCP Server & CLI: mcp-server.md
