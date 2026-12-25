@@ -4,9 +4,9 @@
 
 Zero-dependency Node.js CLI & **stdio MCP Server** for preflighting multi-speaker audio separation pipelines:
 
-- **NIST RTTM Overlap Auditor** (): Parses diarization timelines, totals talk time per speaker, detects padded cross-talk overlap spans, and calculates cross-talk ratios.
-- **Complementary Hann Chunk Planner** (): Computes exact 5-minute + 4-second overlap-add boundaries and sample offsets to eliminate drift in hour-long recordings.
-- **48 kHz Multi-Stem Size Estimator** (): Predicts WAV 48 kHz, MP3 320 kbps, and 96 kbps preview transfer sizes.
+- **NIST RTTM Overlap Auditor (`analyze-rttm`)**: Parses diarization timelines, totals talk time per speaker, detects padded cross-talk overlap spans, and calculates cross-talk ratios.
+- **Complementary Hann Chunk Planner (`plan-chunks`)**: Computes exact 5-minute + 4-second overlap-add boundaries and sample offsets to eliminate drift in hour-long recordings.
+- **48 kHz Multi-Stem Size Estimator (`estimate-stems`)**: Predicts WAV 48 kHz, MP3 320 kbps, and 96 kbps preview transfer sizes.
 
 Built as an open-source companion to [**TalkSplit**](https://talksplit.com/) — browser-based multi-speaker audio separation with 45-second local waveform preview and 48 kHz WAV/MP3/TXT/SRT/RTTM exports.
 
