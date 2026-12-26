@@ -47,3 +47,5 @@ Includes `glama.json` metadata and three tools: `analyze_rttm_overlaps`, `plan_h
 - **GitBook Docs**: https://talksplit.gitbook.io/talksplit-docs/
 - **Engineering Notes (Blogger)**: https://talksplit.blogspot.com/2026/12/how-to-split-overlapping-speakers-at-48.html
 - **Telegraph Engineering Reference**: https://telegra.ph/Multi-Speaker-Audio-Separation-Preflight-Guide-RTTM-Overlaps-Hann-Overlap-Add--48-kHz-Stems-12-25
+
+- **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight
