@@ -50,6 +50,8 @@ Includes `glama.json` metadata and three tools: `analyze_rttm_overlaps`, `plan_h
 
 - **MCPServers.org Directory**: https://mcpservers.org/servers/naive-one/speaker-diarization-preflight
 - **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight
+- **Raindrop Resource Collection**: https://talksplit.raindrop.page/multi-speaker-audio-separation-and-podcast-diarization-tools-78604570
+- **Padlet Engineering Board**: https://padlet.com/shenqione/multi-speaker-audio-separation-podcast-diarization-guide-s026qwhkxucvh1ojjmxk
 
 ## Glama MCP Directory & Inspector
 
