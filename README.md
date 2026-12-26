@@ -54,5 +54,7 @@ Includes `glama.json` metadata and three tools: `analyze_rttm_overlaps`, `plan_h
 ## Glama MCP Directory & Inspector
 
 [![speaker-diarization-preflight MCP server](https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight/badges/score.svg)](https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-naive-one-speaker-diarization-preflight-03460638/badge.svg)](https://www.tensorblock.co/mcp/servers/github-naive-one-speaker-diarization-preflight-03460638)
+
 
 You can browse the three MCP tools (`analyze_rttm_overlaps`, `plan_hann_chunks`, `estimate_stem_export_sizes`), inspect the quality score, and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) via the [Glama listing](https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight).
