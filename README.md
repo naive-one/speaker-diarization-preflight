@@ -48,4 +48,11 @@ Includes `glama.json` metadata and three tools: `analyze_rttm_overlaps`, `plan_h
 - **Engineering Notes (Blogger)**: https://talksplit.blogspot.com/2026/12/how-to-split-overlapping-speakers-at-48.html
 - **Telegraph Engineering Reference**: https://telegra.ph/Multi-Speaker-Audio-Separation-Preflight-Guide-RTTM-Overlaps-Hann-Overlap-Add--48-kHz-Stems-12-25
 
+- **MCPServers.org Directory**: https://mcpservers.org/servers/naive-one/speaker-diarization-preflight
 - **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight
+
+## Glama MCP Directory & Inspector
+
+[![speaker-diarization-preflight MCP server](https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight/badges/score.svg)](https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight)
+
+You can browse the three MCP tools (`analyze_rttm_overlaps`, `plan_hann_chunks`, `estimate_stem_export_sizes`), inspect the quality score, and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) via the [Glama listing](https://glama.ai/mcp/servers/naive-one/speaker-diarization-preflight).
