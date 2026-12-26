@@ -10,6 +10,8 @@ Built alongside [**TalkSplit**](https://talksplit.com/) — an online tool to [s
 - **Long-Form Podcast Post-Production**: Plan 5-minute + 4-second Hann overlap-add windows for hour-long episodes — see [podcast speaker splitter](https://talksplit.com/podcast-speaker-splitter).
 - **Journalism & Research Interviews**: Generate speaker-separated stems, TXT transcripts, SRT captions, and NIST RTTM timelines — see [interview audio splitter](https://talksplit.com/interview-audio-splitter) and [online speaker diarization](https://talksplit.com/speaker-diarization-online).
 - **Dialogue vs. Background Music**: Keep background music and room ambience on a dedicated track — see [separate dialogue from music](https://talksplit.com/separate-dialogue-from-music).
+- **Target Voice Isolation**: Pull one clean target speaker out of noisy multi-talker recordings — see [isolate voice from audio](https://talksplit.com/isolate-voice-from-audio).
+- **Video Multi-Speaker Separation**: Extract audio locally from MP4/MOV/MKV/WebM recordings up to 2 GB and export frame-accurate 48 kHz WAV stems for Premiere or DaVinci Resolve — see [separate voices in video](https://talksplit.com/separate-voices-in-video).
 
 ## Companion Guides
 

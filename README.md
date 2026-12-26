@@ -42,6 +42,8 @@ Includes `glama.json` metadata and three tools: `analyze_rttm_overlaps`, `plan_h
 - [Interview Audio Splitter](https://talksplit.com/interview-audio-splitter)
 - [Online Speaker Diarization & RTTM Export](https://talksplit.com/speaker-diarization-online)
 - [Separate Dialogue from Background Music](https://talksplit.com/separate-dialogue-from-music)
+- [Isolate Voice from Audio](https://talksplit.com/isolate-voice-from-audio)
+- [Separate Voices in Video](https://talksplit.com/separate-voices-in-video)
 
 ## Documentation & Mirrors
 
